@@ -67,7 +67,7 @@ These are the harness's invariants; the code and tests enforce them, and a chang
 
 ## Fleet context
 
-Member of the bamr87 fleet, vendored in the hub as the `projects/outbox` submodule: commit and push here first; the hub bumps its pointer afterwards. The standards live in the hub: <https://github.com/bamr87/bamr87/tree/main/specs> (the Universal Project Standard); this repo's SDLC declaration is `.github/sdlc.yml`. Loops that act on this repo: `claude.yml` (the `@claude` mention handler), `conformance.yml` (the hub's fleet conformance check), `verify.yml` (the fleet verify gate over `features/` and `verify/`), `release.yml` (release-please), `markdown-oneline.yml` (the hub's prose kit: it unwraps a pull request's soft-wrapped Markdown and pushes the fix to that branch), and from the hub the daily fleet-pulse doctor (draft fix PRs for failing workflows) and the issue pipeline (`agent:ready` issues to draft PRs). None of them merges.
+Member of the bamr87 fleet, vendored in the hub as the `projects/outbox` submodule: commit and push here first; the hub bumps its pointer afterwards. The standards live in the hub: <https://github.com/bamr87/bamr87/tree/main/specs> (the Universal Project Standard); this repo's SDLC declaration is `.github/sdlc.yml`. Loops that act on this repo: `claude.yml` (the `@claude` mention handler), `verify.yml` (the fleet verify gate over `features/` and `verify/`), `release.yml` (release-please), `markdown-oneline.yml` (the hub's prose kit: it unwraps a pull request's soft-wrapped Markdown and pushes the fix to that branch), and from the hub the daily fleet-pulse doctor (draft fix PRs for failing workflows) and the issue pipeline (`agent:ready` issues to draft PRs). None of them merges.
 
 ## Standard deviations
 
